@@ -1,0 +1,6 @@
+interface:
+  display_name: "Google 学术与 IEEE 论文检索下载"
+  short_description: "跨库检索、合并论文与被引次数，通过订阅机构访问下载并核验全文"
+  default_prompt: "使用 $ieee-xplore 优先检索 Google 学术，按需从 IEEE 补充信息并下载指定论文。"
+policy:
+  allow_implicit_invocation: true
